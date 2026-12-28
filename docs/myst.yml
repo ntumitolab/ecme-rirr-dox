@@ -18,6 +18,7 @@ project:
   # https://mystmd.org/guide/table-of-contents
   toc:
     - file: index.md
+    - file: MTK_upgrade_notes.md
     - pattern: "*.ipynb"
 
 site:
